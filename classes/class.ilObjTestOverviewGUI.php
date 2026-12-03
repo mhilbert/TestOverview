@@ -494,6 +494,7 @@ class ilObjTestOverviewGUI extends ilObjectPluginGUI implements ilDesktopItemHan
         $tp = new ilRadioGroupInputGUI($this->txt('result_presentation'), 'result_presentation');
         $tp->addOption(new ilRadioOption($this->txt('percentage'), ilObjTestOverview::PRESENTATION_PERCENTAGE));
         $tp->addOption(new ilRadioOption($this->txt('act_max'), ilObjTestOverview::PRESENTATION_POINTS));
+        $tp->addOption(new ilRadioOption($this->txt('marks'), 'marks'));
         $this->form->addItem($tp);
 
         $result_column = new ilCheckboxInputGUI($this->txt('result_column'), 'result_column');
